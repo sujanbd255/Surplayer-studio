@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip project
-        run: unzip -oq ./*.zip -d project
+        run: unzip -oq .github/workflows/surplayer-v2.zip -d project
       - uses: actions/setup-node@v4
         with:
           node-version: 22
